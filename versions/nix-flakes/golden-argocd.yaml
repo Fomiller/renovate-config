@@ -5,4 +5,4 @@
 repo: github.com/Fomiller/flake-hub
 dir: golden-argocd
 sourceUrl: https://github.com/Fomiller/flake-hub
-version: golden-argocd-0.20.0
+version: golden-argocd-0.21.0
